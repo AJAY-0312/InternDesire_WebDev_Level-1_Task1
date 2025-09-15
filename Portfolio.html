@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #212529;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    nav .brand {
+      color: #fff;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #0d6efd;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      background: #f8f9fa;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero img {
+      width: 180px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 4rem 2rem;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: #212529;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 1rem;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Skills */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+    .skill {
+      background: #0d6efd;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 1.5rem;
+    }
+    .education-item h4 {
+      color: #0d6efd;
+    }
+
+    /* Interests */
+    .interests-list {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .interest {
+      background: #198754;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 15px;
+    }
+
+    /* Contact */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    form input, form textarea {
+      padding: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #0d6efd;
+      color: #fff;
+      border: none;
+      padding: 0.8rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    form button:hover {
+      background: #084298;
+    }
+
+    /* Footer */
+    footer {
+      background: #212529;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Mobile Menu */
+    .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      color: white;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #212529;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">MyPortfolio</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#interests">Interests</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <img src="C:\Users\gandu\Downloads\Ajay.jpg" alt="Profile Picture">
+    <h1>Hello, I'm <span style="color:#0d6efd;">G AJAY.</span></h1>
+    <p>Crafting websites that not only work, but inspire.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hello,My name is G AJAY. I am currently pursuing my B.Tech in Computer Science & Engineering(IOT) with a
+    interest in web development.I have gained hands-on experience in HTML, CSS, and JavaScript, and I have built 
+    projects like a personal portfolio website and Other projects. I also have knowledge on Internet of Things.
+    I enjoy solving problems and creating user-friendly, responsive designs. I am excited about this internship
+    because it gives me an opportunity to apply my skills in a professional environment, learn from experienced
+    developers, and contribute to meaningful projects."
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal website built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="card">
+          <h3>E-Commerce Store</h3>
+          <p>Online store with shopping cart and checkout system.</p>
+        </div>
+        <div class="card">
+          <h3>Blog Platform</h3>
+          <p>A blogging application with user authentication and CRUD features.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" style="background:#f8f9fa;">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <span class="skill">HTML & CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+        <span class="skill">SQL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="education-item">
+        <h4>Bachelor of Technology in Computer Science</h4>
+        <p>Kakatiya Institute of Technology & Science, Warangal (2023 - 2027)</p>
+      </div>
+      <div class="education-item">
+        <h4>Intermediate Education</h4>
+        <p>Narayana Junior College(2021 - 2023)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interests -->
+  <section id="interests" style="background:#f8f9fa;">
+    <div class="container">
+      <h2>Interests</h2>
+      <div class="interests-list">
+        <span class="interest">Coding</span>
+        <span class="interest">AI & ML</span>
+        <span class="interest">Traveling</span>
+        <span class="interest">Photography & Editing</span>
+        <span class="interest">Reading Books</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 G AJAY | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
